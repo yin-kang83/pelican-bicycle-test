@@ -29,4 +29,4 @@ abstract: >-
   参考系与远景/近景视差分层，以及像素级/参数级/语义级验证证据与一键复现管线。
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.24745177"
+    value: "10.5281/zenodo.24745176"
