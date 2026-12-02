@@ -1,0 +1,8 @@
+# 工作帧与预览（可由脚本重新生成，不入库）
+scripts/_v7_frames/
+scripts/_v7_frames60/
+scripts/_v7_preview/
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store

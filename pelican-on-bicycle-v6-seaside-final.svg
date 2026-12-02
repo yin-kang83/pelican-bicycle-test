@@ -1,0 +1,692 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="sky3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dff1fb"/>
+      <stop offset="100%" stop-color="#f7fbfd"/>
+    </linearGradient>
+    <linearGradient id="frame3" gradientUnits="userSpaceOnUse"
+        x1="272" y1="270" x2="578" y2="440">
+      <stop offset="0%" stop-color="#2b7a96"/>
+      <stop offset="100%" stop-color="#134b5f"/>
+    </linearGradient>
+    <linearGradient id="seaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a9d6ea"/>
+      <stop offset="45%" stop-color="#7bb8d8"/>
+      <stop offset="100%" stop-color="#5a9cc4"/>
+    </linearGradient>
+    <radialGradient id="lakeGrad" cx="45%" cy="40%" r="75%">
+      <stop offset="0%" stop-color="#bfe3f2"/>
+      <stop offset="55%" stop-color="#8fc9e6"/>
+      <stop offset="100%" stop-color="#6fb3d8"/>
+    </radialGradient>
+    <radialGradient id="body3" cx="40%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ecebe4"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#sky3)"/>
+  <!-- 太阳 -->
+  <g id="sun-drift">
+    <circle cx="694" cy="64" r="32" fill="#ffe9a8"/>
+    <circle cx="694" cy="64" r="46" fill="#ffe9a8" opacity="0.28"/>
+  </g>
+<g id="scroll-sky">
+    <g fill="#ffffff" opacity="0.92">
+      <ellipse cx="128" cy="78" rx="56" ry="17"/>
+      <ellipse cx="168" cy="66" rx="34" ry="15"/>
+      <ellipse cx="480" cy="104" rx="44" ry="13" opacity="0.7"/>
+      <ellipse cx="612" cy="128" rx="36" ry="11" opacity="0.6"/>
+    </g>
+    <g stroke="#6f8fa3" stroke-width="2" fill="none" opacity="0.65">
+      <path d="M210 120 q 8 -8 16 0 q 8 -8 16 0"/>
+      <path d="M246 132 q 7 -7 14 0 q 7 -7 14 0"/>
+      <path d="M300 108 q 6 -6 12 0 q 6 -6 12 0"/>
+    </g>
+<g transform="translate(800 0)">    <g fill="#ffffff" opacity="0.92">
+      <ellipse cx="128" cy="78" rx="56" ry="17"/>
+      <ellipse cx="168" cy="66" rx="34" ry="15"/>
+      <ellipse cx="480" cy="104" rx="44" ry="13" opacity="0.7"/>
+      <ellipse cx="612" cy="128" rx="36" ry="11" opacity="0.6"/>
+    </g>
+    <g stroke="#6f8fa3" stroke-width="2" fill="none" opacity="0.65">
+      <path d="M210 120 q 8 -8 16 0 q 8 -8 16 0"/>
+      <path d="M246 132 q 7 -7 14 0 q 7 -7 14 0"/>
+      <path d="M300 108 q 6 -6 12 0 q 6 -6 12 0"/>
+    </g></g>
+<g transform="translate(1600 0)">    <g fill="#ffffff" opacity="0.92">
+      <ellipse cx="128" cy="78" rx="56" ry="17"/>
+      <ellipse cx="168" cy="66" rx="34" ry="15"/>
+      <ellipse cx="480" cy="104" rx="44" ry="13" opacity="0.7"/>
+      <ellipse cx="612" cy="128" rx="36" ry="11" opacity="0.6"/>
+    </g>
+    <g stroke="#6f8fa3" stroke-width="2" fill="none" opacity="0.65">
+      <path d="M210 120 q 8 -8 16 0 q 8 -8 16 0"/>
+      <path d="M246 132 q 7 -7 14 0 q 7 -7 14 0"/>
+      <path d="M300 108 q 6 -6 12 0 q 6 -6 12 0"/>
+    </g></g>
+<g transform="translate(2400 0)">    <g fill="#ffffff" opacity="0.92">
+      <ellipse cx="128" cy="78" rx="56" ry="17"/>
+      <ellipse cx="168" cy="66" rx="34" ry="15"/>
+      <ellipse cx="480" cy="104" rx="44" ry="13" opacity="0.7"/>
+      <ellipse cx="612" cy="128" rx="36" ry="11" opacity="0.6"/>
+    </g>
+    <g stroke="#6f8fa3" stroke-width="2" fill="none" opacity="0.65">
+      <path d="M210 120 q 8 -8 16 0 q 8 -8 16 0"/>
+      <path d="M246 132 q 7 -7 14 0 q 7 -7 14 0"/>
+      <path d="M300 108 q 6 -6 12 0 q 6 -6 12 0"/>
+    </g></g>
+</g>
+
+<g id="scroll-a">
+  <!-- 远处陆地/灯塔（地平线） -->
+  <path d="M0 296 Q 120 286 240 294 Q 360 284 480 292 Q 600 284 720 292 Q 760 288 800 292 L800 312 L0 312 Z" fill="#a9c9ab"/>
+  <g>
+    <rect x="726" y="238" width="16" height="56" fill="#f4f1e8" stroke="#b9b2a0" stroke-width="1.5"/>
+    <path d="M722 238 h24 l-4 -10 h-16 z" fill="#b3452f"/>
+    <rect x="724" y="222" width="20" height="8" rx="3" fill="#b3452f"/>
+    <circle cx="734" cy="230" r="3" fill="#ffe9a8"/>
+  </g>
+
+  <!-- 海面 -->
+  <path d="M0 300 L800 300 L800 474 Q 400 486 0 474 Z" fill="url(#seaGrad)"/>
+  <!-- 海面波纹 -->
+  <g stroke="#ffffff" stroke-width="2.5" fill="none" opacity="0.5" stroke-linecap="round">
+    <path d="M40 330 q 26 6 52 0"/>
+    <path d="M180 352 q 30 6 60 0"/>
+    <path d="M320 336 q 24 6 48 0"/>
+    <path d="M470 366 q 30 6 60 0"/>
+    <path d="M640 340 q 26 6 52 0"/>
+    <path d="M120 400 q 34 8 68 0"/>
+    <path d="M390 414 q 30 7 60 0"/>
+    <path d="M600 400 q 34 8 68 0"/>
+    <path d="M250 444 q 36 8 72 0"/>
+    <path d="M520 446 q 34 8 68 0"/>
+  </g>
+  <!-- 帆船 -->
+  <g>
+    <path d="M556 372 l0 -30 l22 30 z" fill="#fbfbf6" stroke="#8a99a3" stroke-width="1.5"/>
+    <path d="M554 374 l30 0 l-4 8 l-22 0 z" fill="#6b8fa3"/>
+  </g>
+  <!-- 浪花泡沫 -->
+  <g stroke="#ffffff" stroke-width="6" fill="none" opacity="0.75" stroke-linecap="round">
+    <path d="M0 472 q 120 -8 240 -2 q 160 8 320 0 q 140 -6 240 2"/>
+  </g>
+  <g stroke="#ffffff" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round">
+    <path d="M40 484 q 80 -5 160 0 q 120 5 240 0 q 120 -5 240 0"/>
+  </g>
+
+<g id="scroll-a2" transform="translate(800 0)">
+  <!-- 远处陆地/灯塔（地平线） -->
+  <path d="M0 296 Q 120 286 240 294 Q 360 284 480 292 Q 600 284 720 292 Q 760 288 800 292 L800 312 L0 312 Z" fill="#a9c9ab"/>
+
+  <!-- 海面 -->
+  <path d="M0 300 L800 300 L800 474 Q 400 486 0 474 Z" fill="url(#seaGrad)"/>
+  <!-- 海面波纹 -->
+  <g stroke="#ffffff" stroke-width="2.5" fill="none" opacity="0.5" stroke-linecap="round">
+    <path d="M40 330 q 26 6 52 0"/>
+    <path d="M180 352 q 30 6 60 0"/>
+    <path d="M320 336 q 24 6 48 0"/>
+    <path d="M470 366 q 30 6 60 0"/>
+    <path d="M640 340 q 26 6 52 0"/>
+    <path d="M120 400 q 34 8 68 0"/>
+    <path d="M390 414 q 30 7 60 0"/>
+    <path d="M600 400 q 34 8 68 0"/>
+    <path d="M250 444 q 36 8 72 0"/>
+    <path d="M520 446 q 34 8 68 0"/>
+  </g>
+  <!-- 帆船 -->
+  <g>
+    <path d="M556 372 l0 -30 l22 30 z" fill="#fbfbf6" stroke="#8a99a3" stroke-width="1.5"/>
+    <path d="M554 374 l30 0 l-4 8 l-22 0 z" fill="#6b8fa3"/>
+  </g>
+  <!-- 浪花泡沫 -->
+  <g stroke="#ffffff" stroke-width="6" fill="none" opacity="0.75" stroke-linecap="round">
+    <path d="M0 472 q 120 -8 240 -2 q 160 8 320 0 q 140 -6 240 2"/>
+  </g>
+  <g stroke="#ffffff" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round">
+    <path d="M40 484 q 80 -5 160 0 q 120 5 240 0 q 120 -5 240 0"/>
+  </g>
+
+</g>
+<g transform="translate(1600 0)">
+  <!-- 远处陆地/灯塔（地平线） -->
+  <path d="M0 296 Q 120 286 240 294 Q 360 284 480 292 Q 600 284 720 292 Q 760 288 800 292 L800 312 L0 312 Z" fill="#a9c9ab"/>
+
+  <!-- 海面 -->
+  <path d="M0 300 L800 300 L800 474 Q 400 486 0 474 Z" fill="url(#seaGrad)"/>
+  <!-- 海面波纹 -->
+  <g stroke="#ffffff" stroke-width="2.5" fill="none" opacity="0.5" stroke-linecap="round">
+    <path d="M40 330 q 26 6 52 0"/>
+    <path d="M180 352 q 30 6 60 0"/>
+    <path d="M320 336 q 24 6 48 0"/>
+    <path d="M470 366 q 30 6 60 0"/>
+    <path d="M640 340 q 26 6 52 0"/>
+    <path d="M120 400 q 34 8 68 0"/>
+    <path d="M390 414 q 30 7 60 0"/>
+    <path d="M600 400 q 34 8 68 0"/>
+    <path d="M250 444 q 36 8 72 0"/>
+    <path d="M520 446 q 34 8 68 0"/>
+  </g>
+  <!-- 帆船 -->
+  <g>
+    <path d="M556 372 l0 -30 l22 30 z" fill="#fbfbf6" stroke="#8a99a3" stroke-width="1.5"/>
+    <path d="M554 374 l30 0 l-4 8 l-22 0 z" fill="#6b8fa3"/>
+  </g>
+  <!-- 浪花泡沫 -->
+  <g stroke="#ffffff" stroke-width="6" fill="none" opacity="0.75" stroke-linecap="round">
+    <path d="M0 472 q 120 -8 240 -2 q 160 8 320 0 q 140 -6 240 2"/>
+  </g>
+  <g stroke="#ffffff" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round">
+    <path d="M40 484 q 80 -5 160 0 q 120 5 240 0 q 120 -5 240 0"/>
+  </g>
+
+</g>
+<g transform="translate(2400 0)">
+  <!-- 远处陆地/灯塔（地平线） -->
+  <path d="M0 296 Q 120 286 240 294 Q 360 284 480 292 Q 600 284 720 292 Q 760 288 800 292 L800 312 L0 312 Z" fill="#a9c9ab"/>
+  <g>
+    <rect x="726" y="238" width="16" height="56" fill="#f4f1e8" stroke="#b9b2a0" stroke-width="1.5"/>
+    <path d="M722 238 h24 l-4 -10 h-16 z" fill="#b3452f"/>
+    <rect x="724" y="222" width="20" height="8" rx="3" fill="#b3452f"/>
+    <circle cx="734" cy="230" r="3" fill="#ffe9a8"/>
+  </g>
+
+  <!-- 海面 -->
+  <path d="M0 300 L800 300 L800 474 Q 400 486 0 474 Z" fill="url(#seaGrad)"/>
+  <!-- 海面波纹 -->
+  <g stroke="#ffffff" stroke-width="2.5" fill="none" opacity="0.5" stroke-linecap="round">
+    <path d="M40 330 q 26 6 52 0"/>
+    <path d="M180 352 q 30 6 60 0"/>
+    <path d="M320 336 q 24 6 48 0"/>
+    <path d="M470 366 q 30 6 60 0"/>
+    <path d="M640 340 q 26 6 52 0"/>
+    <path d="M120 400 q 34 8 68 0"/>
+    <path d="M390 414 q 30 7 60 0"/>
+    <path d="M600 400 q 34 8 68 0"/>
+    <path d="M250 444 q 36 8 72 0"/>
+    <path d="M520 446 q 34 8 68 0"/>
+  </g>
+  <!-- 帆船 -->
+  <g>
+    <path d="M556 372 l0 -30 l22 30 z" fill="#fbfbf6" stroke="#8a99a3" stroke-width="1.5"/>
+    <path d="M554 374 l30 0 l-4 8 l-22 0 z" fill="#6b8fa3"/>
+  </g>
+  <!-- 浪花泡沫 -->
+  <g stroke="#ffffff" stroke-width="6" fill="none" opacity="0.75" stroke-linecap="round">
+    <path d="M0 472 q 120 -8 240 -2 q 160 8 320 0 q 140 -6 240 2"/>
+  </g>
+  <g stroke="#ffffff" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round">
+    <path d="M40 484 q 80 -5 160 0 q 120 5 240 0 q 120 -5 240 0"/>
+  </g>
+
+</g>
+</g>
+
+  <!-- 沙滩 -->
+  <path d="M0 474 Q 400 486 800 474 L800 600 L0 600 Z" fill="#f4e7c8"/>
+  <path d="M0 486 Q 400 498 800 486 L800 520 L0 520 Z" fill="#eeddb7" opacity="0.8"/>
+
+  <!-- 海边步道（单车在步道上） -->
+  <path d="M0 508 Q 400 496 800 508 L800 548 Q 400 558 0 548 Z" fill="#e9dab6"/>
+  <path d="M0 528 Q 400 518 800 528" fill="none" stroke="#cfbd92" stroke-width="2.5" stroke-dasharray="12 12"/>
+
+  <!-- 贝壳与海草 -->
+  <g fill="#e7cfa2" stroke="#c9ae7e" stroke-width="1.5">
+    <path d="M96 578 q 10 -14 22 -2 q -6 10 -22 2 z"/>
+    <path d="M660 586 q 10 -12 20 -2 q -6 9 -20 2 z"/>
+  </g>
+  <g stroke="#7fb08a" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M150 592 q 2 -20 12 -30"/>
+    <path d="M166 592 q 4 -16 14 -24"/>
+    <path d="M700 590 q 2 -18 12 -26"/>
+  </g>
+
+  <!-- 椰树（左、右、远） -->
+  <g id="scroll-p">
+<g id="palms">
+    <!-- 左椰树 -->
+    <g transform="translate(76 502)">
+      <path d="M0 0 q 14 -80 6 -150 q -2 -22 -10 -32" fill="none" stroke="#8a6b48" stroke-width="13" stroke-linecap="round"/>
+      <g transform="translate(-4 -182)" fill="#4e9a5f" stroke="#3d7d4b" stroke-width="2">
+        <path d="M0 0 q -58 -30 -78 -6 q 30 8 62 20 z"/>
+        <path d="M0 0 q -40 -52 -14 -72 q 8 30 22 60 z"/>
+        <path d="M0 0 q 12 -60 44 -64 q -14 28 -30 58 z"/>
+        <path d="M0 0 q 58 -34 80 -8 q -32 8 -64 22 z"/>
+        <path d="M0 0 q 44 32 26 62 q -20 -26 -34 -52 z"/>
+        <path d="M0 0 q -40 30 -20 60 q 16 -24 26 -50 z"/>
+      </g>
+      <circle cx="-4" cy="-176" r="7" fill="#a97c46"/>
+      <circle cx="8" cy="-172" r="6" fill="#a97c46"/>
+    </g>
+    <!-- 右椰树（近） -->
+    <g transform="translate(756 502)">
+      <path d="M0 0 q -12 -84 -2 -152 q 3 -20 10 -28" fill="none" stroke="#8a6b48" stroke-width="12" stroke-linecap="round"/>
+      <g transform="translate(6 -180)" fill="#59a869" stroke="#3d7d4b" stroke-width="2">
+        <path d="M0 0 q -56 -26 -76 0 q 30 6 62 18 z"/>
+        <path d="M0 0 q -36 -50 -8 -70 q 6 28 20 58 z"/>
+        <path d="M0 0 q 16 -58 46 -60 q -16 26 -32 56 z"/>
+        <path d="M0 0 q 56 -30 78 -4 q -32 6 -64 20 z"/>
+        <path d="M0 0 q 42 34 22 62 q -18 -26 -30 -52 z"/>
+        <path d="M0 0 q -42 28 -22 60 q 16 -24 26 -50 z"/>
+      </g>
+      <circle cx="4" cy="-174" r="7" fill="#a97c46"/>
+    </g>
+    <!-- 远处小椰树 -->
+    <g transform="translate(612 494) scale(0.5)">
+      <path d="M0 0 q -10 -70 -2 -120" fill="none" stroke="#8a6b48" stroke-width="14" stroke-linecap="round"/>
+      <g transform="translate(4 -122)" fill="#4e9a5f">
+        <path d="M0 0 q -54 -24 -72 0 q 28 6 58 16 z"/>
+        <path d="M0 0 q -30 -46 -4 -62 q 4 24 18 52 z"/>
+        <path d="M0 0 q 18 -50 44 -52 q -14 22 -28 50 z"/>
+        <path d="M0 0 q 52 -26 72 -2 q -30 6 -60 18 z"/>
+      </g>
+    </g>
+  </g>
+<g transform="translate(800 0)">
+<g>
+    <!-- 左椰树 -->
+    <g transform="translate(210 498)">
+      <path d="M0 0 q 14 -80 6 -150 q -2 -22 -10 -32" fill="none" stroke="#8a6b48" stroke-width="13" stroke-linecap="round"/>
+      <g transform="translate(-4 -182)" fill="#4e9a5f" stroke="#3d7d4b" stroke-width="2">
+        <path d="M0 0 q -58 -30 -78 -6 q 30 8 62 20 z"/>
+        <path d="M0 0 q -40 -52 -14 -72 q 8 30 22 60 z"/>
+        <path d="M0 0 q 12 -60 44 -64 q -14 28 -30 58 z"/>
+        <path d="M0 0 q 58 -34 80 -8 q -32 8 -64 22 z"/>
+        <path d="M0 0 q 44 32 26 62 q -20 -26 -34 -52 z"/>
+        <path d="M0 0 q -40 30 -20 60 q 16 -24 26 -50 z"/>
+      </g>
+      <circle cx="-4" cy="-176" r="7" fill="#a97c46"/>
+      <circle cx="8" cy="-172" r="6" fill="#a97c46"/>
+    </g>
+    <!-- 右椰树（近） -->
+    <g transform="translate(690 506)">
+      <path d="M0 0 q -12 -84 -2 -152 q 3 -20 10 -28" fill="none" stroke="#8a6b48" stroke-width="12" stroke-linecap="round"/>
+      <g transform="translate(6 -180)" fill="#59a869" stroke="#3d7d4b" stroke-width="2">
+        <path d="M0 0 q -56 -26 -76 0 q 30 6 62 18 z"/>
+        <path d="M0 0 q -36 -50 -8 -70 q 6 28 20 58 z"/>
+        <path d="M0 0 q 16 -58 46 -60 q -16 26 -32 56 z"/>
+        <path d="M0 0 q 56 -30 78 -4 q -32 6 -64 20 z"/>
+        <path d="M0 0 q 42 34 22 62 q -18 -26 -30 -52 z"/>
+        <path d="M0 0 q -42 28 -22 60 q 16 -24 26 -50 z"/>
+      </g>
+      <circle cx="4" cy="-174" r="7" fill="#a97c46"/>
+    </g>
+    <!-- 远处小椰树 -->
+    <g transform="translate(430 490) scale(0.5)">
+      <path d="M0 0 q -10 -70 -2 -120" fill="none" stroke="#8a6b48" stroke-width="14" stroke-linecap="round"/>
+      <g transform="translate(4 -122)" fill="#4e9a5f">
+        <path d="M0 0 q -54 -24 -72 0 q 28 6 58 16 z"/>
+        <path d="M0 0 q -30 -46 -4 -62 q 4 24 18 52 z"/>
+        <path d="M0 0 q 18 -50 44 -52 q -14 22 -28 50 z"/>
+        <path d="M0 0 q 52 -26 72 -2 q -30 6 -60 18 z"/>
+      </g>
+    </g>
+  </g>
+</g>
+
+<g transform="translate(1600 0)">
+<g>
+    <!-- 左椰树 -->
+    <g transform="translate(150 504)">
+      <path d="M0 0 q 14 -80 6 -150 q -2 -22 -10 -32" fill="none" stroke="#8a6b48" stroke-width="13" stroke-linecap="round"/>
+      <g transform="translate(-4 -182)" fill="#4e9a5f" stroke="#3d7d4b" stroke-width="2">
+        <path d="M0 0 q -58 -30 -78 -6 q 30 8 62 20 z"/>
+        <path d="M0 0 q -40 -52 -14 -72 q 8 30 22 60 z"/>
+        <path d="M0 0 q 12 -60 44 -64 q -14 28 -30 58 z"/>
+        <path d="M0 0 q 58 -34 80 -8 q -32 8 -64 22 z"/>
+        <path d="M0 0 q 44 32 26 62 q -20 -26 -34 -52 z"/>
+        <path d="M0 0 q -40 30 -20 60 q 16 -24 26 -50 z"/>
+      </g>
+      <circle cx="-4" cy="-176" r="7" fill="#a97c46"/>
+      <circle cx="8" cy="-172" r="6" fill="#a97c46"/>
+    </g>
+    <!-- 右椰树（近） -->
+    <g transform="translate(330 500)">
+      <path d="M0 0 q -12 -84 -2 -152 q 3 -20 10 -28" fill="none" stroke="#8a6b48" stroke-width="12" stroke-linecap="round"/>
+      <g transform="translate(6 -180)" fill="#59a869" stroke="#3d7d4b" stroke-width="2">
+        <path d="M0 0 q -56 -26 -76 0 q 30 6 62 18 z"/>
+        <path d="M0 0 q -36 -50 -8 -70 q 6 28 20 58 z"/>
+        <path d="M0 0 q 16 -58 46 -60 q -16 26 -32 56 z"/>
+        <path d="M0 0 q 56 -30 78 -4 q -32 6 -64 20 z"/>
+        <path d="M0 0 q 42 34 22 62 q -18 -26 -30 -52 z"/>
+        <path d="M0 0 q -42 28 -22 60 q 16 -24 26 -50 z"/>
+      </g>
+      <circle cx="4" cy="-174" r="7" fill="#a97c46"/>
+    </g>
+    <!-- 远处小椰树 -->
+    <g transform="translate(520 492) scale(0.5)">
+      <path d="M0 0 q -10 -70 -2 -120" fill="none" stroke="#8a6b48" stroke-width="14" stroke-linecap="round"/>
+      <g transform="translate(4 -122)" fill="#4e9a5f">
+        <path d="M0 0 q -54 -24 -72 0 q 28 6 58 16 z"/>
+        <path d="M0 0 q -30 -46 -4 -62 q 4 24 18 52 z"/>
+        <path d="M0 0 q 18 -50 44 -52 q -14 22 -28 50 z"/>
+        <path d="M0 0 q 52 -26 72 -2 q -30 6 -60 18 z"/>
+      </g>
+    </g>
+  </g>
+</g>
+<g transform="translate(2400 0)">
+<g>
+    <!-- 左椰树 -->
+    <g transform="translate(76 502)">
+      <path d="M0 0 q 14 -80 6 -150 q -2 -22 -10 -32" fill="none" stroke="#8a6b48" stroke-width="13" stroke-linecap="round"/>
+      <g transform="translate(-4 -182)" fill="#4e9a5f" stroke="#3d7d4b" stroke-width="2">
+        <path d="M0 0 q -58 -30 -78 -6 q 30 8 62 20 z"/>
+        <path d="M0 0 q -40 -52 -14 -72 q 8 30 22 60 z"/>
+        <path d="M0 0 q 12 -60 44 -64 q -14 28 -30 58 z"/>
+        <path d="M0 0 q 58 -34 80 -8 q -32 8 -64 22 z"/>
+        <path d="M0 0 q 44 32 26 62 q -20 -26 -34 -52 z"/>
+        <path d="M0 0 q -40 30 -20 60 q 16 -24 26 -50 z"/>
+      </g>
+      <circle cx="-4" cy="-176" r="7" fill="#a97c46"/>
+      <circle cx="8" cy="-172" r="6" fill="#a97c46"/>
+    </g>
+    <!-- 右椰树（近） -->
+    <g transform="translate(756 502)">
+      <path d="M0 0 q -12 -84 -2 -152 q 3 -20 10 -28" fill="none" stroke="#8a6b48" stroke-width="12" stroke-linecap="round"/>
+      <g transform="translate(6 -180)" fill="#59a869" stroke="#3d7d4b" stroke-width="2">
+        <path d="M0 0 q -56 -26 -76 0 q 30 6 62 18 z"/>
+        <path d="M0 0 q -36 -50 -8 -70 q 6 28 20 58 z"/>
+        <path d="M0 0 q 16 -58 46 -60 q -16 26 -32 56 z"/>
+        <path d="M0 0 q 56 -30 78 -4 q -32 6 -64 20 z"/>
+        <path d="M0 0 q 42 34 22 62 q -18 -26 -30 -52 z"/>
+        <path d="M0 0 q -42 28 -22 60 q 16 -24 26 -50 z"/>
+      </g>
+      <circle cx="4" cy="-174" r="7" fill="#a97c46"/>
+    </g>
+    <!-- 远处小椰树 -->
+    <g transform="translate(612 494) scale(0.5)">
+      <path d="M0 0 q -10 -70 -2 -120" fill="none" stroke="#8a6b48" stroke-width="14" stroke-linecap="round"/>
+      <g transform="translate(4 -122)" fill="#4e9a5f">
+        <path d="M0 0 q -54 -24 -72 0 q 28 6 58 16 z"/>
+        <path d="M0 0 q -30 -46 -4 -62 q 4 24 18 52 z"/>
+        <path d="M0 0 q 18 -50 44 -52 q -14 22 -28 50 z"/>
+        <path d="M0 0 q 52 -26 72 -2 q -30 6 -60 18 z"/>
+      </g>
+    </g>
+  </g>
+</g>
+</g>
+
+
+
+
+  <!-- 帆船（多艘） -->
+  <g id="scroll-b">
+<g id="sailboats">
+    <!-- 远帆船 1 -->
+    <g transform="translate(238 352)">
+      <path d="M0 0 l0 -26 l20 26 z" fill="#fbfbf6" stroke="#8a99a3" stroke-width="1.2"/>
+      <path d="M-2 2 l26 0 l-4 7 l-18 0 z" fill="#7d8f9c"/>
+      <line x1="0" y1="-2" x2="-12" y2="2" stroke="#8a99a3" stroke-width="1"/>
+    </g>
+    <!-- 远帆船 2（更小） -->
+    <g transform="translate(430 330) scale(0.7)">
+      <path d="M0 0 l0 -26 l20 26 z" fill="#fbfbf6" stroke="#8a99a3" stroke-width="1.2"/>
+      <path d="M-2 2 l26 0 l-4 7 l-18 0 z" fill="#8fa2b0"/>
+    </g>
+    <!-- 近帆船（右侧，大一点） -->
+    <g transform="translate(660 360)">
+      <path d="M0 0 l0 -40 l30 40 z" fill="#fbfbf6" stroke="#8a99a3" stroke-width="1.5"/>
+      <path d="M34 0 l0 -30 l-22 30 z" fill="#f1f1ea" stroke="#8a99a3" stroke-width="1.5"/>
+      <path d="M-4 3 l44 0 l-7 11 l-30 0 z" fill="#b3452f"/>
+      <line x1="17" y1="-44" x2="17" y2="4" stroke="#8a6b48" stroke-width="2"/>
+    </g>
+  </g>
+<g transform="translate(800 0)"><g transform="translate(-260 0)">
+<g>
+    <!-- 远帆船 1 -->
+    <g transform="translate(238 352)">
+      <path d="M0 0 l0 -26 l20 26 z" fill="#fbfbf6" stroke="#8a99a3" stroke-width="1.2"/>
+      <path d="M-2 2 l26 0 l-4 7 l-18 0 z" fill="#7d8f9c"/>
+      <line x1="0" y1="-2" x2="-12" y2="2" stroke="#8a99a3" stroke-width="1"/>
+    </g>
+    <!-- 远帆船 2（更小） -->
+    <g transform="translate(430 330) scale(0.7)">
+      <path d="M0 0 l0 -26 l20 26 z" fill="#fbfbf6" stroke="#8a99a3" stroke-width="1.2"/>
+      <path d="M-2 2 l26 0 l-4 7 l-18 0 z" fill="#8fa2b0"/>
+    </g>
+    <!-- 近帆船（右侧，大一点） -->
+    <g transform="translate(660 360)">
+      <path d="M0 0 l0 -40 l30 40 z" fill="#fbfbf6" stroke="#8a99a3" stroke-width="1.5"/>
+      <path d="M34 0 l0 -30 l-22 30 z" fill="#f1f1ea" stroke="#8a99a3" stroke-width="1.5"/>
+      <path d="M-4 3 l44 0 l-7 11 l-30 0 z" fill="#b3452f"/>
+      <line x1="17" y1="-44" x2="17" y2="4" stroke="#8a6b48" stroke-width="2"/>
+    </g>
+  </g>
+</g></g>
+
+<g transform="translate(1600 0)"><g transform="translate(180 0)">
+<g>
+    <!-- 远帆船 1 -->
+    <g transform="translate(238 352)">
+      <path d="M0 0 l0 -26 l20 26 z" fill="#fbfbf6" stroke="#8a99a3" stroke-width="1.2"/>
+      <path d="M-2 2 l26 0 l-4 7 l-18 0 z" fill="#7d8f9c"/>
+      <line x1="0" y1="-2" x2="-12" y2="2" stroke="#8a99a3" stroke-width="1"/>
+    </g>
+    <!-- 远帆船 2（更小） -->
+    <g transform="translate(430 330) scale(0.7)">
+      <path d="M0 0 l0 -26 l20 26 z" fill="#fbfbf6" stroke="#8a99a3" stroke-width="1.2"/>
+      <path d="M-2 2 l26 0 l-4 7 l-18 0 z" fill="#8fa2b0"/>
+    </g>
+    <!-- 近帆船（右侧，大一点） -->
+    <g transform="translate(660 360)">
+      <path d="M0 0 l0 -40 l30 40 z" fill="#fbfbf6" stroke="#8a99a3" stroke-width="1.5"/>
+      <path d="M34 0 l0 -30 l-22 30 z" fill="#f1f1ea" stroke="#8a99a3" stroke-width="1.5"/>
+      <path d="M-4 3 l44 0 l-7 11 l-30 0 z" fill="#b3452f"/>
+      <line x1="17" y1="-44" x2="17" y2="4" stroke="#8a6b48" stroke-width="2"/>
+    </g>
+  </g>
+</g></g>
+<g transform="translate(2400 0)">
+<g>
+    <!-- 远帆船 1 -->
+    <g transform="translate(238 352)">
+      <path d="M0 0 l0 -26 l20 26 z" fill="#fbfbf6" stroke="#8a99a3" stroke-width="1.2"/>
+      <path d="M-2 2 l26 0 l-4 7 l-18 0 z" fill="#7d8f9c"/>
+      <line x1="0" y1="-2" x2="-12" y2="2" stroke="#8a99a3" stroke-width="1"/>
+    </g>
+    <!-- 远帆船 2（更小） -->
+    <g transform="translate(430 330) scale(0.7)">
+      <path d="M0 0 l0 -26 l20 26 z" fill="#fbfbf6" stroke="#8a99a3" stroke-width="1.2"/>
+      <path d="M-2 2 l26 0 l-4 7 l-18 0 z" fill="#8fa2b0"/>
+    </g>
+    <!-- 近帆船（右侧，大一点） -->
+    <g transform="translate(660 360)">
+      <path d="M0 0 l0 -40 l30 40 z" fill="#fbfbf6" stroke="#8a99a3" stroke-width="1.5"/>
+      <path d="M34 0 l0 -30 l-22 30 z" fill="#f1f1ea" stroke="#8a99a3" stroke-width="1.5"/>
+      <path d="M-4 3 l44 0 l-7 11 l-30 0 z" fill="#b3452f"/>
+      <line x1="17" y1="-44" x2="17" y2="4" stroke="#8a6b48" stroke-width="2"/>
+    </g>
+  </g>
+</g>
+</g>
+
+
+  <!-- 单车阴影（步道上） -->
+  <ellipse cx="428" cy="522" rx="196" ry="12" fill="#c9b489" opacity="0.55"/>
+  <!-- 自行车：后轮 -->
+  <g transform="rotate(0.0 272 432)">
+    <circle cx="272" cy="432" r="86" fill="none" stroke="#20323a" stroke-width="10"/>
+    <circle cx="272" cy="432" r="72" fill="none" stroke="#93a7b1" stroke-width="2"/>
+    <g stroke="#93a7b1" stroke-width="1.6">
+      <line x1="272" y1="360" x2="272" y2="504"/>
+      <line x1="200" y1="432" x2="344" y2="432"/>
+      <line x1="221" y1="381" x2="323" y2="483"/>
+      <line x1="323" y1="381" x2="221" y2="483"/>
+    </g>
+    <circle cx="272" cy="432" r="8" fill="#20323a"/>
+  </g>
+  <!-- 前轮 -->
+  <g transform="rotate(37.0 578 432)">
+    <circle cx="578" cy="432" r="86" fill="none" stroke="#20323a" stroke-width="10"/>
+    <circle cx="578" cy="432" r="72" fill="none" stroke="#93a7b1" stroke-width="2"/>
+    <g stroke="#93a7b1" stroke-width="1.6">
+      <line x1="578" y1="360" x2="578" y2="504"/>
+      <line x1="506" y1="432" x2="650" y2="432"/>
+      <line x1="527" y1="381" x2="629" y2="483"/>
+      <line x1="629" y1="381" x2="527" y2="483"/>
+    </g>
+    <circle cx="578" cy="432" r="8" fill="#20323a"/>
+  </g>
+
+  <!-- 车架 -->
+  <g stroke="url(#frame3)" stroke-width="13" fill="none" stroke-linecap="round">
+    <!-- 座管 -->
+    <line x1="430" y1="432" x2="386" y2="292"/>
+    <!-- 上管：座管顶 → 头管上端 -->
+    <line x1="386" y1="292" x2="505" y2="280"/>
+    <!-- 下管：五通 → 头管下端 -->
+    <line x1="430" y1="432" x2="523" y2="330"/>
+    <!-- 后上叉 / 后下叉 -->
+    <line x1="272" y1="432" x2="386" y2="292"/>
+    <line x1="272" y1="432" x2="430" y2="432"/>
+    <!-- 前叉：头管下端 → 前轴 -->
+    <line x1="523" y1="330" x2="578" y2="432"/>
+  </g>
+  <!-- 头管（转向轴，单独加粗一段） -->
+  <line x1="505" y1="280" x2="523" y2="330" stroke="url(#frame3)" stroke-width="17" stroke-linecap="round"/>
+
+  <!-- 曲柄与踏板（先画，让脚蹼压在上面） -->
+  <g>
+    <!-- 后飞轮（小） -->
+    <circle cx="272" cy="432" r="11" fill="none" stroke="#111" stroke-width="3"/>
+    <circle cx="272" cy="432" r="14" fill="none" stroke="#111" stroke-width="1.6" stroke-dasharray="3 2.4"/>
+    <circle cx="272" cy="432" r="4" fill="#111"/>
+    <!-- 牙盘（大，前） -->
+    <circle cx="430" cy="432" r="26" fill="none" stroke="#111" stroke-width="4.5"/>
+    <circle cx="430" cy="432" r="29.5" fill="none" stroke="#111" stroke-width="1.8" stroke-dasharray="4 3"/>
+    <circle cx="430" cy="432" r="7" fill="#111"/>
+    <!-- 链条：黑色闭合回路（绕过飞轮与牙盘） -->
+    <path d="M272 418 L430 402.5 A29.5 29.5 0 0 1 430 461.5 L272 446 A14 14 0 0 1 272 418"
+          fill="none" stroke="#111" stroke-width="4.6" stroke-dasharray="6 3.6"
+          stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- 曲柄臂 -->
+    <line x1="430" y1="432" x2="469.8" y2="465.4" stroke="#111" stroke-width="8" stroke-linecap="round"/>
+    <line x1="430" y1="432" x2="390.2" y2="398.6" stroke="#111" stroke-width="8" stroke-linecap="round"/>
+    <!-- 脚踏 -->
+    <rect x="450.8" y="460.4" width="38" height="10" rx="4" fill="#111"/>
+    <rect x="371.2" y="393.6" width="38" height="10" rx="4" fill="#111"/>
+  </g>
+
+  <!-- 座垫（露出前端） -->
+  <g>
+    <path d="M356 278 q 22 -10 44 -2 q 10 8 4 16 q -20 6 -48 -2 z" fill="#20323a"/>
+    <line x1="386" y1="292" x2="386" y2="306" stroke="#20323a" stroke-width="6"/>
+  </g>
+
+  <!-- ===== 鹈鹕（整体上移，坐在鞍座上） ===== -->
+  <g transform="translate(0 0.00)">
+    <!-- 尾巴 -->
+    <path d="M292 254 q -34 -2 -46 16 q 26 12 50 -2 z" fill="#f4f3ec" stroke="#c9c8bd" stroke-width="2.5"/>
+    <!-- 身体 -->
+    <ellipse cx="372" cy="248" rx="84" ry="62" fill="url(#body3)" stroke="#c9c8bd" stroke-width="3" transform="rotate(-10 372 248)"/>
+    <!-- 翅膀 -->
+    <path d="M338 218 q 66 -10 104 30 q -26 34 -70 30 q -40 -6 -34 -60 z"
+          fill="#e8e7de" stroke="#bdbcb0" stroke-width="2.2"/>
+    <path d="M344 254 q 34 -20 70 0 q -20 34 -56 30 q -16 -6 -14 -30 z"
+          fill="#dbdacf" stroke="#bdbcb0" stroke-width="1.6"/>
+    <g stroke="#b9b8ab" stroke-width="1.6" fill="none">
+      <path d="M352 236 q 30 8 56 22"/>
+      <path d="M356 254 q 26 8 48 20"/>
+      <path d="M362 272 q 22 6 40 16"/>
+    </g>
+    <!-- 脖子 -->
+    <path d="M420 212 q 10 -52 46 -72 q 26 -14 42 2 q -30 12 -36 44 q -6 34 -22 46 q -18 10 -30 -20 z"
+          fill="#fbfbf6" stroke="#c9c8bd" stroke-width="2.6"/>
+    <!-- 头 -->
+    <circle cx="492" cy="132" r="30" fill="#fbfbf6" stroke="#c9c8bd" stroke-width="2.6"/>
+    <path d="M476 108 q 4 -16 18 -20 q 0 14 -6 22 z" fill="#f4f3ec" stroke="#c9c8bd" stroke-width="1.6"/>
+    <!-- 眼 -->
+    <circle cx="503" cy="124" r="6.5" fill="#f4c542" stroke="#2b2b2b" stroke-width="2"/>
+    <circle cx="504" cy="124" r="2.8" fill="#2b2b2b"/>
+    <!-- 喙 -->
+    <path d="M518 126 q 84 -2 118 16 q -14 12 -40 8 q -46 -4 -80 -12 z"
+          fill="#f5a623" stroke="#c07c0f" stroke-width="2"/>
+    <path d="M518 142 q 60 22 102 22 q -12 30 -48 32 q -42 2 -58 -28 z"
+          fill="#f7b955" stroke="#c07c0f" stroke-width="2"/>
+    <path d="M528 152 q 46 16 84 18 q -12 18 -38 20 q -32 0 -46 -18 z" fill="#efd9a8" opacity="0.8"/>
+    <!-- 骑行帽（帽体+帽檐+束带） -->
+    <g id="cycling-cap">
+      <path d="M460 124 q 2 -36 34 -40 q 34 -4 36 32 q -36 -10 -70 8 z"
+            fill="#b3452f" stroke="#8a2f20" stroke-width="2.5"/>
+      <path d="M476 110 q 16 -14 38 -11" stroke="#f4f1e8" stroke-width="3" fill="none" opacity="0.9"/>
+      <path d="M470 119 q 18 -13 40 -10" stroke="#f4f1e8" stroke-width="3" fill="none" opacity="0.65"/>
+      <path d="M518 118 q 28 -2 42 7 q 2 7 -7 9 q -19 2 -37 -5 z"
+            fill="#7f2a1c" stroke="#64200f" stroke-width="2"/>
+      <path d="M502 126 q 4 18 16 24" stroke="#64200f" stroke-width="2.6" fill="none"/>
+    </g>
+    <!-- 腿：肚皮下缘 -> 脚踏 -->
+    <path d="M 386.0 300.0 Q 394.1 343.3 390.2 398.6" fill="none" stroke="#e0a24a" stroke-width="9" stroke-linecap="round"/>
+    <path d="M 398.0 300.0 Q 459.9 348.7 469.8 465.4" fill="none" stroke="#d89a44" stroke-width="9" stroke-linecap="round"/>
+    <!-- 蹼足压在两块脚踏上 -->
+    <g fill="#e0a24a" stroke="#b77f2a" stroke-width="1.6">
+      <path d="M 378.2 390.6 q 28 -4 36 9 q -20 9 -36 0 z"/>
+      <path d="M 457.8 457.4 q 28 -4 36 9 q -20 9 -36 0 z"/>
+    </g>
+
+    <!-- 表情（微笑线与腮红） -->
+    <path d="M544 146 q 8 -4 14 0" stroke="#c07c0f" stroke-width="2" fill="none"/>
+  </g>
+  <!-- 骑手手臂（第一层：翅膀伸向车把） -->
+  <g id="rider-arm">
+    <path d="M430 258 q 50 -26 96 -14 q 24 8 38 6 q 6 3 2 8 q -20 12 -46 6 q -34 -8 -90 2 z"
+          fill="#efeee6" stroke="#bdbdb2" stroke-width="2.4"/>
+    <path d="M436 256 q 48 -18 88 -8 q 20 5 32 3" fill="none" stroke="#cfcec3" stroke-width="2"/>
+  </g>
+
+  <!-- 车把（第二层：画在手臂之上，压住翅膀末端） -->
+  <g id="handlebar-front">
+    <!-- 立管（连接头管） -->
+    <line x1="505" y1="280" x2="512" y2="270" stroke="#20323a" stroke-width="10" stroke-linecap="round"/>
+    <!-- 平把 -->
+    <path d="M452 278 Q 512 264 570 278" fill="none" stroke="#20323a" stroke-width="9" stroke-linecap="round"/>
+    <!-- 左右握把 -->
+    <rect x="438" y="270" width="34" height="16" rx="8" fill="#20323a"/>
+    <rect x="548" y="270" width="34" height="16" rx="8" fill="#20323a"/>
+    <!-- 把立连接件 -->
+    <circle cx="512" cy="270" r="8" fill="#20323a"/>
+    <!-- 车铃（装在把上） -->
+    <line x1="524" y1="268" x2="524" y2="256" stroke="#8a99a3" stroke-width="3"/>
+    <circle cx="524" cy="250" r="9" fill="#f0c14b" stroke="#a8811f" stroke-width="2"/>
+  </g>
+
+  <!-- 手（第三层：手掌与三指扣在右握把上） -->
+  <g id="rider-hand" transform="translate(566 278)">
+    <ellipse cx="0" cy="0" rx="15" ry="11" fill="#fbfbf6" stroke="#bdbdb2" stroke-width="2.2"/>
+    <circle cx="-4" cy="-10" r="4.4" fill="#fbfbf6" stroke="#bdbdb2" stroke-width="1.6"/>
+    <circle cx="4" cy="-10" r="4.4" fill="#fbfbf6" stroke="#bdbdb2" stroke-width="1.6"/>
+    <circle cx="11" cy="-3" r="4.4" fill="#fbfbf6" stroke="#bdbdb2" stroke-width="1.6"/>
+    <path d="M-8 6 q 8 6 18 2" stroke="#bdbdb2" stroke-width="1.6" fill="none"/>
+  </g>
+  <!-- 鞍座（前端可见） -->
+  <g>
+    <!-- 座管（露出段） -->
+    <line x1="386" y1="292" x2="386" y2="304" stroke="#20323a" stroke-width="7" stroke-linecap="round"/>
+    <!-- 坐垫：鼻端朝前，后端略宽 -->
+    <path d="M334 302 q 30 -13 62 -3 q 7 9 -5 14 q -28 7 -52 -4 z" fill="#20323a"/>
+    <path d="M340 305 q 24 -6 46 0" stroke="#3b4a52" stroke-width="2" fill="none"/>
+  </g>
+<!-- 小草 -->
+  <g stroke="#7fb08a" stroke-width="3" stroke-linecap="round">
+    <path d="M120 566 q 4 -16 12 -22"/>
+    <path d="M132 566 q 6 -14 14 -18"/>
+    <path d="M700 560 q 4 -14 12 -20"/>
+    <path d="M712 560 q 6 -12 14 -16"/>
+  </g>
+  <text x="400" y="584" font-family="Microsoft YaHei, sans-serif" font-size="17" fill="#41604f" text-anchor="middle">鹈鹕测试 · 海边骑车 · 握把版（v6）</text>
+
+  <!-- 标志：蓝色大肥鱼制作 -->
+  <g id="signature">
+    <rect x="590" y="546" width="202" height="36" rx="18" fill="#ffffff" opacity="0.86" stroke="#8fc1e3" stroke-width="2"/>
+    <g transform="translate(616 564)">
+      <ellipse cx="0" cy="0" rx="13" ry="8" fill="#3d9bd4"/>
+      <path d="M12 0 l11 -8 l0 16 z" fill="#3d9bd4"/>
+      <circle cx="-6" cy="-2" r="2.2" fill="#ffffff"/>
+      <path d="M-4 6 q 7 6 14 1" stroke="#2a7fb5" stroke-width="1.6" fill="none"/>
+      <path d="M-2 -7 q 4 -6 9 -2" stroke="#2a7fb5" stroke-width="1.6" fill="none"/>
+    </g>
+    <text x="646" y="570" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="bold" fill="#2a7fb5">蓝色大肥鱼制作</text>
+  </g>
+</svg>

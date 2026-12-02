@@ -1,0 +1,53 @@
+== python ==
+3.12.14 (main, Sep  1 2026, 14:17:39) [MSC v.1944 64 bit (AMD64)]
+exe: C:\Users\Administrator\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe
+Pillow: 12.3.0 | numpy: 2.3.5
+
+== disk ==
+C:/ free 208.0 GB / total 400.0 GB
+D:/ free 356.2 GB / total 531.1 GB
+E:/ free 93.7 GB / total 465.8 GB
+
+== minidump ==
+(none)
+
+== edge ==
+edge: C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+edge --version: 正在现有浏览器会话中打开。
+
+== ffmpeg ==
+ffmpeg hits: (not found)
+
+== root files ==
+logo-蓝色大肥鱼.png                                               7772 B  sha256[:16]=257c93ac228e8061
+logo-蓝色大肥鱼.svg                                                731 B  sha256[:16]=5488a533b0564256
+pelican-on-bicycle-sea-animated.svg                         23300 B  sha256[:16]=4358798db3eb5f9f
+pelican-on-bicycle-v6-seaside-final.png                    146968 B  sha256[:16]=6e56cdb099c28516
+pelican-on-bicycle-v6-seaside-final.svg                     33162 B  sha256[:16]=6039de5380b79cd0
+pelican-riding-sea-60s.mp4                               10944018 B  sha256[:16]=e4065af8926534cd
+pelican-riding-sea-small.gif                              1073963 B  sha256[:16]=c93193adceb1e6b4
+pelican-riding-sea.gif                                    1958716 B  sha256[:16]=d7e3998cf56e2dce
+pelican-riding-sea.mp4                                     232216 B  sha256[:16]=743f1a1e9d476ac1
+README.md                                                   17075 B  sha256[:16]=29b738adb80680b9
+交接说明-鹈鹕腿部生物学修正-20261202.md                                   8715 B  sha256[:16]=20641ea839d080fe
+
+== gif ==
+pelican-riding-sea.gif size (640, 480) frames 24 duration 60 loop 0
+pelican-riding-sea-small.gif size (400, 300) frames 24 duration 60 loop 0
+pelican-riding.gif (missing)
+
+== mp4 ==
+ffprobe: None
+pelican-riding-sea.mp4 size 232216 | ffprobe unavailable
+pelican-riding-sea-60s.mp4 size 10944018 | ffprobe unavailable
+
+== baseline render (v6 svg -> png vs saved png) ==
+edge rc: 0
+edge stderr tail: ['[11944:22508:1202/100608.757:ERROR:chrome\\browser\\importer\\edge_china_browsers\\edge_qqbrowser_importer_utils_win.cc:165] QQBrowser user data path not found.', '146968 bytes written to file C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\pelican-v6-probe.png']
+orig: (800, 600) 146968 B | rendered: (800, 600) 146968 B
+pixel diff: max=0 mean=0.0000 changed(>10/chan)=0 px
+
+== gif frame samples ==
+saved: D:\Documents\deepseek-harness\default-workspace\鹈鹕测试\scripts\_probe_gif_frames
+
+== done ==

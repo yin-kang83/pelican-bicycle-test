@@ -1,0 +1,10 @@
+frame0 vs static png: changed px=40 (max diff=101)
+leg length max deviation: 0.000000 px (tibia=120, tarsus=70)
+ankle max frame-to-frame jump: near=14.4 px, far=16.5 px
+foot-on-pedal offset: min=10.97 max=10.97 px
+chainring region: 24/24 帧相邻帧有变化（min=448 max=1060 px）
+freewheel region: 24/24 帧相邻帧有变化（min=758 max=1064 px）
+kinematics: crank=15.00°/f chainring=15.00°/f chain=7.60px/f chainring_rim=7.72px/f
+            flywheel=22.50°/f flywheel_rim=7.74px/f wheel=22.50°/f ground=33.77px/f bg=33.33px/f
+            chain slip vs chainring=-1.6% vs flywheel=-1.8%; wheel-ground slip=-1.3%; ratio=1.497
+loop totals: crank=360° chain=182.4px(=19 链节周期) flywheel=540° wheel=540° bg=800px

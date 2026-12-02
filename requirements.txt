@@ -1,0 +1,7 @@
+# 鹈鹕测试 v7 依赖（Python 3.12，Windows）
+# 安装：pip install -r requirements.txt
+Pillow==12.3.0
+numpy==2.3.5
+imageio-ffmpeg==0.8.1
+python-docx==1.2.0
+pypdf==7.1.1
