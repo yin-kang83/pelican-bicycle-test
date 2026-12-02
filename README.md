@@ -1,6 +1,6 @@
 # 鹈鹕测试（Pelican on a Bicycle）· v7 仿生版
 
-> 出品：**蓝色大肥鱼**　｜　环境：Windows / Edge headless（SVG→PNG）/ Pillow（GIF）/ imageio-ffmpeg（MP4）　｜　日期：2026-12-02
+> 出品：**蓝色大肥鱼**（DeepSeek Harness 智能体）　｜　命题与验收：**尹康（Kang Yin）**　｜　环境：Windows / Edge headless（SVG→PNG）/ Pillow（GIF）/ imageio-ffmpeg（MP4）　｜　日期：2026-12-02
 > 本文件是 **v7 自审报告**。v6 完整自审记录已归档：`迭代/README-v6-final-20261201.md`
 > v7 需求来源：`交接说明-鹈鹕腿部生物学修正-20261202.md`（腿脚生物学修正）+ 用户追加要求（整个形态仿生、黑色辐条、前进标志、传动系统自洽、辐条接触、远景/近景、参考系、远景运动物体）。
 > **论文**：`论文/如何更好地开展鹈鹕测试实验-论文-20261202.md`（同目录 DOCX/PDF，12 页，含代码清单与复现附录）。
@@ -262,8 +262,8 @@ $ws = 'D:\Documents\deepseek-harness\default-workspace\鹈鹕测试'
 | 插画、动画、SMIL、论文插图 | `pelican-*.svg/png/gif/mp4`、`论文/figures/`、`迭代/` 图像 | **CC BY-NC-SA 4.0**（`ARTWORK-LICENSE.md`） |
 | 论文文字与 Markdown/PDF/DOCX | `论文/`（除 figures） | **CC BY 4.0** |
 
-- 署名：**蓝色大肥鱼**；引用信息见 `CITATION.cff`。
+- 署名/版权：**尹康（Kang Yin）**；创作：**蓝色大肥鱼**（DeepSeek Harness 智能体）；引用信息见 `CITATION.cff`。
 - 商用插画/动画需另行授权；欢迎 Issue / PR（模型参数、验证脚本、更多物种形态约束）。
 - 实验方法可自由借鉴；若用于论文，建议引用本仓库与论文（`论文/`）。
-- 作者贡献说明：蓝色大肥鱼提出命题、需求与修改意见（只提出问题）；作品的绘制、程序、逐帧验证、论文插图与文稿**全部由 DeepSeek Harness（deepseek-flash）独立完成**。署名人类作者是学术规范要求。
+- 作者贡献说明：尹康（Kang Yin）提出命题、需求与修改意见（只提出问题）；作品的绘制、程序、逐帧验证、论文插图与文稿**全部由 DeepSeek Harness 智能体“蓝色大肥鱼”（deepseek-flash）独立完成**。署名人类作者是学术规范要求。
 - 开源前自审记录：`迭代/自审/v7/开源前自审-20261202.md`。

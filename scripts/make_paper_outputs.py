@@ -413,6 +413,7 @@ def build_pdf():
     if PDF.exists():
         PDF.unlink()
     cmd = [find_edge(), "--headless=new", "--disable-gpu", "--no-first-run",
+           "--virtual-time-budget=15000",
            "--no-default-browser-check", "--no-pdf-header-footer",
            "--print-to-pdf=" + str(PDF), "--window-size=1200,1600",
            HTML.as_uri()]

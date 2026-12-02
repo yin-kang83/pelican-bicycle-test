@@ -1,9 +1,10 @@
 cff-version: 1.2.0
-message: "如果引用本工作，请使用以下信息。作者贡献：蓝色大肥鱼提出命题与修改意见；实现、验证与文稿由 DeepSeek Harness（deepseek-flash）完成。"
+message: "如果引用本工作，请使用以下信息。作者贡献：尹康提出命题与修改意见；实现、验证与文稿由 DeepSeek Harness 智能体“蓝色大肥鱼”（deepseek-flash）完成。"
 title: "如何更好地开展“鹈鹕测试”实验——二维仿生骑行动画的约束建模、参数化生成与可验证迭代方法"
 type: software
 authors:
-  - name: "蓝色大肥鱼 (Blue Fat Fish)"
+  - name: "尹康 (Kang Yin)"
+    orcid: "https://orcid.org/0009-0001-2723-1293"
 version: "1.0.0"
 date-released: "2026-12-02"
 url: "https://github.com/yin-kang83/pelican-bicycle-test"
