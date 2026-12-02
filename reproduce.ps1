@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """鹈鹕测试 v7 一键复现（Windows PowerShell 5+/7）。
 
 运行：在仓库根目录执行  .\reproduce.ps1
