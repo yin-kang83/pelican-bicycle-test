@@ -6,6 +6,7 @@
 输出：论文/如何更好地开展鹈鹕测试实验-论文-20261202.docx / .pdf / .html
 """
 import html as html_mod
+import os
 import re
 import subprocess
 import sys
@@ -27,7 +28,18 @@ DOCX = MD.with_suffix(".docx")
 PDF = MD.with_suffix(".pdf")
 HTML = MD.with_suffix(".html")
 
-EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
+EDGE_CANDIDATES = [
+    os.environ.get("EDGE_PATH", ""),
+    r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
+    r"C:\Program Files\Microsoft\Edge\Application\msedge.exe",
+]
+
+
+def find_edge():
+    for p in EDGE_CANDIDATES:
+        if p and Path(p).exists():
+            return p
+    raise RuntimeError("msedge not found; set EDGE_PATH or install Edge")
 
 CN_BODY = "宋体"
 CN_HEAD = "黑体"
@@ -284,7 +296,7 @@ def build_docx(blocks):
             run = p.add_run(b[1])
             set_run_font(run, CN_BODY, "Cambria Math", 11)
     doc.core_properties.title = "如何更好地开展“鹈鹕测试”实验"
-    doc.core_properties.author = "蓝色大肥鱼制作"
+    doc.core_properties.author = "蓝色大肥鱼"
     doc.save(DOCX)
     return n_img
 
@@ -400,7 +412,7 @@ hr { display: none; }
 def build_pdf():
     if PDF.exists():
         PDF.unlink()
-    cmd = [EDGE, "--headless=new", "--disable-gpu", "--no-first-run",
+    cmd = [find_edge(), "--headless=new", "--disable-gpu", "--no-first-run",
            "--no-default-browser-check", "--no-pdf-header-footer",
            "--print-to-pdf=" + str(PDF), "--window-size=1200,1600",
            HTML.as_uri()]

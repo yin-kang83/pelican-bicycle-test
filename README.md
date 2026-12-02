@@ -1,10 +1,11 @@
 # 鹈鹕测试（Pelican on a Bicycle）· v7 仿生版
 
-> 出品：**蓝色大肥鱼制作**　｜　环境：Windows / Edge headless（SVG→PNG）/ Pillow（GIF）/ imageio-ffmpeg（MP4）　｜　日期：2026-12-02
+> 出品：**蓝色大肥鱼**　｜　环境：Windows / Edge headless（SVG→PNG）/ Pillow（GIF）/ imageio-ffmpeg（MP4）　｜　日期：2026-12-02
 > 本文件是 **v7 自审报告**。v6 完整自审记录已归档：`迭代/README-v6-final-20261201.md`
 > v7 需求来源：`交接说明-鹈鹕腿部生物学修正-20261202.md`（腿脚生物学修正）+ 用户追加要求（整个形态仿生、黑色辐条、前进标志、传动系统自洽、辐条接触、远景/近景、参考系、远景运动物体）。
 > **论文**：`论文/如何更好地开展鹈鹕测试实验-论文-20261202.md`（同目录 DOCX/PDF，12 页，含代码清单与复现附录）。
-> **复现**：`reproduce.ps1` + `requirements.txt`（详见 §6）；远端仓库：Gitee / GitHub `yin-kang83/pelican-bicycle-test`。
+> **复现**：`reproduce.ps1` + `requirements.txt`（详见 §6）；**已开源**：Gitee / GitHub `yin-kang83/pelican-bicycle-test`（public）。
+> **协议**：构建代码 MIT；插画/动画 CC BY-NC-SA 4.0；论文文字 CC BY 4.0（见 `LICENSE`、`ARTWORK-LICENSE.md`）。
 
 ## 1. 成品（v7）
 
@@ -19,8 +20,8 @@
 | `pelican-riding-sea-v7.mp4` | 800×600，H.264 High，24fps，1.00s，24 帧 | 267,497 B |
 | `pelican-riding-sea-60s-v7.mp4` | 800×600，H.264 High，24fps，**60.00s，1440 帧**（含 60s 连续太阳轨迹） | 15,235,633 B |
 | `pelican-on-bicycle-sea-animated-v7.svg` | SMIL 浏览器动画（背景/近景/轮/鱼/身体/海鸥） | 43,527 B |
-| `论文/如何更好地开展鹈鹕测试实验-论文-20261202.md` | 论文（命题：如何更好开展鹈鹕测试实验，含代码/复现/证据） | 37,519 B |
-| `论文/….docx / .pdf` | 论文 Word / PDF（12 页，8 图 9 表） | 2,923,512 / 4,535,053 B |
+| `论文/如何更好地开展鹈鹕测试实验-论文-20261202.md` | 论文（命题：如何更好开展鹈鹕测试实验，含代码/复现/证据） | 40,174 B |
+| `论文/….docx / .pdf` | 论文 Word / PDF（12 页，8 图 9 表） | 2,924,631 / 4,558,370 B |
 | `reproduce.ps1` + `requirements.txt` | 一键复现脚本与依赖版本 | — |
 | `scripts/build_v7.py` | 静态构建（v6 模板 + v7 形态/腿脚 + 渲染/局部图/diff） | — |
 | `scripts/build_v7_anim.py` | 24 帧动画管线（逐帧 IK → GIF/MP4） | — |
@@ -142,8 +143,8 @@
 | 蓝鱼 | 4 圈/循环（−140°→+1300°，整数圈无缝） |
 | 身体起伏 | 6 次/循环（2.2px） |
 | 太阳 | **不烘焙进帧**：透明 PNG 由 ffmpeg overlay 连续 60s 运动，中心 (694,64)→(424,85)，x=−4.5px/s、y=+0.35px/s，跨 4s 循环连续 |
-| 抽帧校验 | t=0/20/40/59 检测太阳中心 (693.5,64.3)/(603.8,70.1)/(514.0,78.1)/(428.5,84.1)，与理论值误差 **<1px** |
-| 首帧校验 | 基准帧 f000（无损）与静态差异仅太阳区（6,520px，bbox 648,18–739,109）；H.264 有损 t=0 与静态差异 >60/100 阈值为 3,040/423px（编码噪声） |
+| 抽帧校验 | t=0/20/40/59 检测太阳中心 (693.5,64.3)/(603.8,70.1)/(514.0,78.1)/(428.1,83.8)，与理论值误差 **<1px** |
+| 首帧校验 | 基准帧 f000（无损）与静态差异仅太阳区（6,520px，bbox 648,18–739,109）；H.264 有损 t=0 与静态差异 >60/100 阈值为 3,071/392px（编码噪声） |
 | 文件 | 800×600，H.264 High，24fps，15,235,633 B |
 
 ### 5.3 参考系、景深分层与视差（本轮追加）
@@ -197,6 +198,9 @@ $ws = 'D:\Documents\deepseek-harness\default-workspace\鹈鹕测试'
 # 60 秒 MP4（96 帧 4s 循环 ×15 + 60s 太阳 overlay）
 & $py "$ws\scripts\build_v7_60s.py"
 
+# 视差分层/参考系校验（需先有 _v7_frames 与 _v7_frames60）
+& $py "$ws\scripts\verify_layers.py"
+
 # 论文插图与 DOCX/PDF
 & $py "$ws\scripts\make_paper_figs.py"
 & $py "$ws\scripts\make_paper_outputs.py"
@@ -247,3 +251,18 @@ $ws = 'D:\Documents\deepseek-harness\default-workspace\鹈鹕测试'
 |---|---|
 | v1—v6 | 骑车鹈鹕基础版 → 环形湖/圆形湖 → 握手把 → 海边+骑行帽 → v6-final（椰子/帆船/滚动背景/传动/MP4） |
 | **v7** | 腿脚生物学重做（两段腿/后弯踝/四趾蹼足/远腿遮挡/逐帧 IK 不拉伸）+ 整体形态仿生（喙比例/黑飞羽/尾）+ 黑辐条且**延长到轮胎内缘** + 车轮 180° 对置转动标记 + **传动系统速度自洽重算**（牙盘/飞轮 R 29.5/19.7≈1.5，链条-齿轮-车轮-地面闭环，见 §5.1）+ **参考系（bike-fixed）与四层视差**（远景 1/3× / 中景 1× / 主体 0× / 新增近景 2×；远景海鸥起伏、帆船升沉独立运动）+ 蓝鱼绕轮前进标志 + 后轮扬尘 + 短循环背景同块拼接无缝 + SMIL 重建 + 24 帧 GIF/MP4 重建 + **60 秒 MP4（96 帧×15 + 太阳 overlay，传动/景深同样自洽）** + 论文（DOCX/PDF，12 页）+ 一键复现脚本 + 远端仓库（Gitee/GitHub） |
+
+## 10. 开源协议与引用
+
+本仓库已公开（Gitee / GitHub：`yin-kang83/pelican-bicycle-test`），按内容类型分别授权：
+
+| 内容 | 路径 | 授权 |
+|---|---|---|
+| 构建代码（生成器、复现脚本、论文图表/转换脚本） | `scripts/`、`reproduce.ps1` | **MIT**（`LICENSE`） |
+| 插画、动画、SMIL、论文插图 | `pelican-*.svg/png/gif/mp4`、`论文/figures/`、`迭代/` 图像 | **CC BY-NC-SA 4.0**（`ARTWORK-LICENSE.md`） |
+| 论文文字与 Markdown/PDF/DOCX | `论文/`（除 figures） | **CC BY 4.0** |
+
+- 署名：**蓝色大肥鱼**；引用信息见 `CITATION.cff`。
+- 商用插画/动画需另行授权；欢迎 Issue / PR（模型参数、验证脚本、更多物种形态约束）。
+- 实验方法可自由借鉴；若用于论文，建议引用本仓库与论文（`论文/`）。
+- 开源前自审记录：`迭代/自审/v7/开源前自审-20261202.md`。

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "如果引用本工作，请使用以下信息。"
+title: "如何更好地开展“鹈鹕测试”实验——二维仿生骑行动画的约束建模、参数化生成与可验证迭代方法"
+type: software
+authors:
+  - name: "蓝色大肥鱼 (Blue Fat Fish)"
+version: "1.0.0"
+date-released: "2026-12-02"
+url: "https://github.com/yin-kang83/pelican-bicycle-test"
+repository-code: "https://github.com/yin-kang83/pelican-bicycle-test"
+repository-artifact: "https://gitee.com/yin-kang83/pelican-bicycle-test"
+license:
+  - MIT
+  - CC-BY-NC-SA-4.0
+  - CC-BY-4.0
+keywords:
+  - 二维动画
+  - 矢量图形
+  - 仿生设计
+  - 逆运动学
+  - 运动学自洽
+  - 参考系
+  - 视差分层
+  - 可复现实验
+abstract: >-
+  以“鹈鹕测试”v6→v7 为案例的实验方法学工作：给出五步实验框架（定义对/约束建模/
+  参数化生成/可验证性/迭代协议）、鸟类腿两段解析 IK、自行车传动速度闭环与循环整数条件、
+  参考系与远景/近景视差分层，以及像素级/参数级/语义级验证证据与一键复现管线。
