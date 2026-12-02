@@ -14,6 +14,7 @@ WS = Path(__file__).resolve().parent.parent
 PAPER = WS / "论文"
 FIG = PAPER / "figures"
 PV = WS / "scripts" / "_v7_preview"
+EV = WS / "迭代" / "自审" / "v7"
 
 FONT_CN = "C:/Windows/Fonts/msyh.ttc"
 FONT_CN_BD = "C:/Windows/Fonts/msyhbd.ttc"
@@ -200,9 +201,38 @@ def fig_drivetrain_geometry():
 
 
 # ---------------- 腿部合成图 ----------------
+def ensure_crops():
+    """缺预览图时从静态 PNG 现算（干净 clone / 单独运行本脚本时可用）。"""
+    static = WS / "pelican-on-bicycle-v7-seaside-final.png"
+    if not static.exists():
+        raise FileNotFoundError("缺少静态图：%s（请先运行 scripts/build_v7.py）" % static)
+    im = Image.open(static).convert("RGB")
+    PV.mkdir(parents=True, exist_ok=True)
+    jobs = [
+        ("static_wheels_2x.png", (180, 330, 700, 540), 2),
+        ("static_drivetrain_3x.png", (240, 380, 500, 480), 3),
+        ("near_layer_2x.png", (0, 530, 800, 600), 2),
+        ("crop_legs_300pct.png", (300, 270, 530, 510), 3),
+    ]
+    for name, box, scale in jobs:
+        out = PV / name
+        if not out.exists():
+            c = im.crop(box)
+            c.resize((c.width * scale, c.height * scale), Image.LANCZOS).save(out)
+
+
+def pick(name):
+    """优先用工作预览，其次用随仓库提交的自审证据（干净 clone 可用）。"""
+    for base in (PV, EV):
+        p2 = base / name
+        if p2.exists():
+            return p2
+    raise FileNotFoundError("缺少 %s：请先运行 build_v7.py / build_v7_anim.py / build_v7_60s.py" % name)
+
+
 def fig_legs():
-    left = Image.open(PV / "crop_legs_300pct.png").convert("RGB")
-    right = Image.open(PV / "anim_legs_8.png").convert("RGB")
+    left = Image.open(pick("crop_legs_300pct.png")).convert("RGB")
+    right = Image.open(pick("anim_legs_8.png")).convert("RGB")
     h = 560
     lw = int(left.width * h / left.height)
     rw = int(right.width * h / right.height)
@@ -228,7 +258,7 @@ def fig_legs():
 
 # ---------------- 车轮细节标注 ----------------
 def fig_wheels():
-    base = Image.open(PV / "static_wheels_2x.png").convert("RGB")
+    base = Image.open(pick("static_wheels_2x.png")).convert("RGB")
     W, H = base.width + 20, base.height + 200
     im = Image.new("RGB", (W, H), "#ffffff")
     im.paste(base, (10, 110))
@@ -257,9 +287,11 @@ def fig_wheels():
 
 
 def copy_others():
-    shutil.copyfile(PV / "compare_v6_left_v7_right.png", FIG / "fig2_compare.png")
-    shutil.copyfile(PV / "anim_drivetrain_4.png", FIG / "fig6_drivetrain_frames.png")
-    shutil.copyfile(PV / "v7_60s_strip.png", FIG / "fig7_60s_strip.png")
+    pairs = [("compare_v6_left_v7_right.png", "fig2_compare.png"),
+             ("anim_drivetrain_4.png", "fig6_drivetrain_frames.png"),
+             ("v7_60s_strip.png", "fig7_60s_strip.png")]
+    for src_name, dst_name in pairs:
+        shutil.copyfile(pick(src_name), FIG / dst_name)
     print("copied fig2/fig6/fig7")
 
 
@@ -317,6 +349,7 @@ def fig_parallax():
 
 def main():
     FIG.mkdir(parents=True, exist_ok=True)
+    ensure_crops()
     fig_framework()
     fig_drivetrain_geometry()
     fig_legs()
