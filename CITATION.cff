@@ -30,3 +30,5 @@ abstract: >-
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24745176"
+  - type: doi
+    value: "10.5281/zenodo.24746771"
